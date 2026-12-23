@@ -310,11 +310,12 @@ These were never meant to be seen. `build.py` regenerates all of them except the
 | 990 | older part 8. Its text ends with "AND IF YOURE A NICE GUY MAYBE I WILL WRITE BACK TO YOU" |
 | 1012 | the logo of part 8 |
 | 1000 | the font of the main program |
-| 998 | HAM picture, 352 pixels wide: a red and a blue ball with their shadows on a blue plane, apparently a raytracer test. The last 90 lines are left |
+| 998 | HAM picture, 352 pixels wide: a red ball and a black mirror ball with their shadows on a blue plane, apparently a raytracer test. The mirror ball looks blue because it reflects the plane. The last 90 lines are left |
+| 995 | the same picture as 998, saved one bitplane after the other: the end of plane 1 and the start of plane 2. It has the 22 top lines that are missing in 998, but only in this one plane |
 | 992 | packed picture, 320 pixels wide in 32 colours: a "MUSIC" logo between two neon tubes, with a handwritten neon word that looks like "erne". The drawing is complete, but the palette is lost. The stripes of the letters stop at the C, so it was probably unfinished |
 | 974 | **unfinished ENIGMA logo** of part 1, packed: the last 58 lines (see below) |
 | 1014 | the same unfinished logo as raw data: lines 13–84 of the first bitplane |
-| 995, 937 | not identified |
+| 937 | not identified |
 
 **The unfinished ENIGMA logo.** Files 974 and 1014 share nine lines, and these are identical to the pixel.
 Together they show the first bitplane of the logo from line 13 to the bottom.

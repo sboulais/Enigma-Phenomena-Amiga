@@ -1,0 +1,24 @@
+# The raytraced fractal of Enigma, part 9.
+# All numbers were measured from the pictures. x right, y up, z away from us.
+
+size	320 150
+middle	160 61			# the camera looks at this pixel
+screen	400			# distance to the screen, in pixels
+eye	0 30 0
+frames	8
+depth	2			# nothing in the picture needs more
+
+sky	12			# red = h^12, blue = h - red
+lamp	100 230 200
+ambient	0.1
+diffuse	1 0.9			# spheres, ground
+phong	1 20
+
+# reflection, iterations, then c = (z-700)/430 + i*x/130
+fractal	0.3 16 700 430 130
+
+# One long worm that dives under the ground and comes up again.
+# top x z, step x z, height = -25 + 90*cos(18*k), spheres -24 to 5
+worm	-20 400  -16 -40  -25 90 18  -24 5
+skin	25  0 1 0  0		# radius, colour, reflection
+slip	2 -0.5			# picture 2 is half a degree wrong !

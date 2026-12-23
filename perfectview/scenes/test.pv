@@ -1,0 +1,24 @@
+# A new scene, not from Enigma: mirrors, colours and the worm together.
+
+size	320 200
+middle	160 70
+screen	300
+eye	0 45 0
+depth	6
+
+sky	12
+lamp	-150 260 60
+ambient	0.1
+diffuse	1 0.9
+phong	1 20
+
+fractal	0.3 16 420 260 130
+
+sphere	  0 40 260 40   0 0 0    0.9	# the mirror
+sphere	-85 25 215 25   1 0 0    0.3
+sphere	 80 25 205 25   1 0.8 0  0.3
+sphere	-32 12 165 12   0 0.6 1  0.3
+sphere	 34 12 160 12   1 0 1    0.3
+
+worm	60 560  -26 0  -25 120 15  -12 12
+skin	22  0 1 0  0

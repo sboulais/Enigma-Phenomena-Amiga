@@ -1,0 +1,19 @@
+# The deleted raytracer test on the Enigma disk (header blocks 998 and 995).
+# Fitted by computer to the 90 lines that are left, so no round numbers here.
+# The small ball is black with a perfect mirror. It looks blue because it
+# shows the ground.
+
+size	352 112
+middle	176 40.915
+screen	286.867
+eye	0 30 0
+depth	4
+
+lamp	2.52 268.409 73.994
+ambient	0.125
+diffuse	1.013 1.006
+phong	0.681 14.137
+
+ground	0 0 1  0.243
+sphere	-49.298 40.674 283.225 29.591  1 0 0  0.296
+sphere	 49.029 40.723 281.278 19.585  0 0 0  1
